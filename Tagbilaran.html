@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style2.css">
+    <title>Property Rental Webpage</title>
+     
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1 id="e">SwiftLease</h1>
+            <a href="index.html">Home</a>
+            <a href="Agents.html">Agents</a>
+            <a href="about.html">About Us</a>
+            <img class="tmc" src="305581329_566109715315405_4644353552556533913_n.png">
+     
+            </nav>
+    </header>
+         
+    
+    <div class="container">
+        
+        
+       
+       
+        <div class="property-listing">
+            <div class="heart" onclick="toggleHeart()">❤</div>
+            <div id="slider-container">
+                <div class="slider">
+                    <div class="slide"><img src="429322508_1074541157092245_5700893902662387683_n.jpg" alt="Property 1"></div>
+                    <div class="slide"><img src="429418523_2340293872840333_4255718877934042213_n.jpg" alt="Property 1"></div>
+                    <div class="slide"><img src="429484973_782570243752990_1610860339869325359_n.jpg" alt="Property 1"></div>
+                    <div class="slide"><img src="429422024_939273634473051_3744339612386587446_n.jpg" alt="Property 1"></div>
+                    <!-- Add more slides as needed -->
+
+                    
+                </div>
+                <button id="prev" class="slider-button" onclick="prevSlide()">❮</button>
+                <button id="next" class="slider-button" onclick="nextSlide()">❯</button>
+                
+            </div>
+            
+            <h2 id="h">2 Bedrooms Cozy Condo for rent</h2>
+            <p class="location"> <i style="color: blue;" class="fas fa-map-marker-alt"> </i> Location: Tagbilaran, Bohol </i></p>
+            <p class="rating"> &#9733; Rating: 4.9/5</p>
+            <p class="price">Price: php 15,000/per month</p>
+     
+            <form id="rentalForm">
+                <label for="days">Number of Month:</label>
+                <input type="number" id="days" name="days" min="1" required>
+        
+                <button type="button" onclick="calculateTotal()">Calculate Total</button>
+            </form>
+        
+            <h3>Total Cost: Php <span id="totalCost">0</span></h3>
+        
+
+            <p style="background-color: rgb(221, 229, 236); padding: 10px; border-radius: 10px; font-size: 15px;"> 
+                Welcome to our charming and cozy condo for rent, nestled in a serene neighborhood. This inviting space features a beautifully designed interior, offering comfort and convenience at every turn. With a warm ambiance and stylish furnishings, it's the perfect retreat after a busy day. Enjoy modern amenities, including a fully equipped kitchen, cozy living area, and a tranquil bedroom for restful nights. Step outside to a private balcony or patio, where you can unwind and soak in the peaceful surroundings. Conveniently located near shops, restaurants, and attractions, our cozy condo provides an ideal haven for your next getaway.
+
+            </p>
+            <br>
+            <a href="index.html" id="backButton">Go Back</a>
+        </div>
+      
+       
+    </div>
+    
+
+    <div class="contain">
+        <div class="card">
+          <img src="a.jpg" alt="Avatar" class="avatar">
+          <h1>Agent Information</h1>
+          <p><strong>Name:</strong> Dzey Arcel Saavedra </p>
+          <p><strong>Email:</strong> saavedradzeyarcel@gmail.com</p>
+          <p><strong>Phone:</strong> 0912345678</p>
+          <a href="https://scontent.fceb1-2.fna.fbcdn.net/v/t39.30808-6/416424653_3621636734758053_8844880676910063828_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=efb6e6&_nc_eui2=AeHUqYi_hgc8qr6NvOCchV8GmOFtzY74ZYWY4W3NjvhlhRz5DgguUgyS_5vmH3Txly-pdCiaz8k9GNgYhZaXTH7c&_nc_ohc=JiVBQVPifa8AX-5JcGs&_nc_ht=scontent.fceb1-2.fna&oh=00_AfBvG6Oitspok1HSy04e3tPOE5uNv2igbF5Xz_fTiN39Ag&oe=65E4945C" class="contact-link">Contact </a>
+        </div>
+      
+     </div>
+
+     <footer>
+        <div class="footer-content">
+            <div>
+                <h3>Contact Us</h3>
+                <p>Email: contact@propertyrental.com</p>
+                <p>Phone: +123456789</p>
+                <p>Address: 123 Main Street, City, Country</p>
+            </div>
+            <div>
+                <h3>About Us</h3>
+                <p>Welcome to Property Rental! We provide the best rental solutions for all your property needs.</p>
+            </div>
+            <div class="fotlik">
+                <h3>Follow Us</h3>
+                <a href="#" class="fa fa-facebook">Facebook</a>
+                <a href="#" class="fa fa-twitter">Twitter</a>
+                <a href="#" class="fa fa-instagram">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2021 Property Rental. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script src="Scripttagbi.js"></script>
+
+</body>
+
+</html>

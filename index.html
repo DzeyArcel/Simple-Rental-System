@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+    <title>Property Rental Webpage</title>
+
+</head>
+
+<body>
+    <section class="sec1">
+    <header>
+        <nav>
+            <h1 id="e">SwiftLease</h1>
+            <a href="index.html">Home</a>
+            <a href="Agents.html">Agents</a>
+            <a href="about.html">About Us </a>
+
+        </nav>
+
+
+    </header>
+
+
+        <h1 class="find">SwiftLease Properties</h1>
+        <p>SwiftLease is a user-friendly property rental platform that seamlessly connects landlords with tenants, streamlining the leasing process with swift efficiency. Offering a diverse range of listings and intuitive search features, SwiftLease ensures a hassle-free experience for both property owners and renters alike.</p>
+       
+
+        
+        
+    </section>
+
+    <div class="container">
+        <h3>Property for Rent in Bohol</h3>
+        <div class="search-container">
+            <input type="text" id="search-input" list="suggestions" placeholder="Search property, location, city"
+                onkeypress="enterpress(event)">
+            <button onclick="searchProperty()">Search</button>
+        </div>
+
+        <datalist id="suggestions">
+            <option value="2 Bedrooms">
+            <option value="Ubay">
+            <option value="Tagbilaran">
+            <option value="4 Bedroom">
+            <option value="Trinidad">
+            <!-- Add more suggestions as needed -->
+          </datalist>
+
+        <div class="property-listing">
+            
+            <img src="420119062_373002472012592_4481818741348528911_n.jpg" alt="Property 1">
+            <h2>2 Bedrooms Small House for Rent in Ubay</h2>
+            <p class="location"> <i class="fas fa-map-marker-alt"> </i> Location: Ubay,Bohol </i></p>
+            <p class="rating"> &#9733; Rating: 4.5/5</p>
+            <p class="price">Price: php 1,200</p>
+            <p>A charming 2-bedroom apartment available for rent, featuring modern amenities and a convenient location near shops and public transportation.</p>
+            <a href="tel: 09318528380" class="call-btn">Contact</a> <a href="Ubay1.html" id="viewBtn">View</a>
+        </div>
+
+
+        <div class="property-listing">
+            <img src="428981012_1435043917417274_5783776492489515930_n.jpg" alt="Property 2">
+            <h2>5 Bedrooms Beach House for rent</h2>
+             <p class="location"> <i class="fas fa-map-marker-alt"> </i> Location: Talibon, Bohol</i> </p>  
+              <p class="rating"> &#9733; Rating: 4.2/5</p>
+            <p class="price">Price: php 1350/per day</p>
+            <p>Spacious 5-bedroom house for rent with a fenced backyard, perfect for families, and close to schools and parks.</p>
+            <a href="tel:09318528380" class="call-btn">Contact</a> <a href="Talibon1.html" id="viewBtn">View</a>
+        </div>
+        <div class="property-listing">
+            <img src="428474733_1056400375436375_7424553617472101456_n.jpg" alt="Property 3">
+            <h2>10 Bedrooms Apartment for rent</h2>
+            <p class="location"> <i class="fas fa-map-marker-alt"> </i> Location: Trinidad, Bohol</i> </p>
+              <p class="rating"> &#9733; Rating: 4.7/5</p>
+            <p class="price">Price: php 900/per day</p>
+            <p>Cozy studio apartment in a quiet neighborhood, fully furnished and inclusive of utilities, making it an ideal choice for a single professional or student.
+            </p>
+            <a href="tel:1234567890" class="call-btn">Contact</a> <a href="Trinidad.html" id="viewBtn">View</a>
+        </div>
+
+        <div class="property-listing">
+            <img src="eyJidWNrZXQiOiJwcmQtbGlmdWxsY29ubmVjdC1iYWNrZW5kLWIyYi1pbWFnZXMiLCJrZXkiOiJpbmdlc3Rlci8zMWM1MWI5YS1kNzM3LTQ1NDItYjA5ZC0wNDZlZGM0NTk5OWYvaG9tZS0xLmpwZyIsImJyYW5kIjoiRE9UUFJPUEVSVFkiLCJlZGl0cyI.jfif" alt="Property 4">
+            <h2>1 Bedroom Condo for rent in The Rise Ubay</h2>
+            <p class="location"> <i class="fas fa-map-marker-alt"> </i> Location: Ubay, Bohol</i> </p>
+             <p class="rating"> &#9733; Rating: 4.9/5</p>
+            <p class="price">Price: php 15,200/per month</p>
+            <p>A stylish condo rental property offering modern amenities and a convenient location, providing residents with a comfortable and contemporary living space.</p>
+            <a href="tel:1234567890" class="call-btn">Contact</a> <a href="Ubay2.html" id="viewBtn">View</a>
+        </div>
+
+        <div class="property-listing">
+            <img src="429322508_1074541157092245_5700893902662387683_n.jpg" alt="Property 3">
+            <h2>2 Bedrooms Cozy Condo for rent</h2>
+            <p class="location"> <i class="fas fa-map-marker-alt"> </i> Location: Tagbilaran, Bohol</i> </p>
+             <p class="rating">  &#9733; Rating: 4.9/5</p>
+            <p class="price">Price: php 15,000/month</p>
+            <p>It is a nicely designed and decorated condo, very functional, fully furnished....</p>
+            <a href="tel:1234567890" class="call-btn">Contact</a> <a href="Tagbilaran.html" id="viewBtn">View</a>
+        </div>
+
+       
+
+    </div>
+
+
+    <div class="pagination">
+     
+        <a href="index.html" class="page-link">1</a>
+        <a href="index2.html" class="page-link">2</a>
+      
+       
+    </div>
+  
+</ul>
+
+
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3>Contact Us</h3>
+                <p>Email: SwiftLease@.com</p>
+                <p>Phone: +123456789</p>
+                <p>Address: 123 Tubog, Ubay, Bohol</p>
+            </div>
+            <div>
+                <h3>About Us</h3>
+                <p>Welcome to Property Rental! We provide the best rental solutions for all your property needs.</p>
+            </div>
+            <div class="fotlik">
+                <h3>Follow Us</h3>
+                <a href="#" class="fa fa-facebook">Facebook</a>
+                <a href="#" class="fa fa-twitter">Twitter</a>
+                <a href="#" class="fa fa-instagram">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Property Rental. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="Script1.js"></script>
+
+</body>
+
+</html>

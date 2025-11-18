@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style2.css">
+    <title>Property Rental Webpage</title>
+     
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1 id="e">SwiftLease</h1>
+            <a href="index.html">Home</a>
+            <a href="Agents.html">Agents</a>
+            <a href="about.html">About Us</a>
+            <img class="tmc" src="305581329_566109715315405_4644353552556533913_n.png">
+     
+            </nav>
+    </header>
+         
+    
+    <div class="container">
+        
+        
+       
+       
+        <div class="property-listing">
+            <div class="heart" onclick="toggleHeart()">❤</div>
+            <div id="slider-container">
+                <div class="slider">
+                    <div class="slide"><img src="547564_1200x800.jpg" alt="Property 1"></div>
+                    <div class="slide"><img src="547562_1200x800.jpg" alt="Property 1"></div>
+                    <div class="slide"><img src="547563_1200x800.jpg" alt="Property 1"></div>
+                    <div class="slide"><img src="422867535_734306942128031_6460818548436225273_n.jpg" alt="Property 1"></div>
+                    <!-- Add more slides as needed -->
+
+                    
+                </div>
+                <button id="prev" class="slider-button" onclick="prevSlide()">❮</button>
+                <button id="next" class="slider-button" onclick="nextSlide()">❯</button>
+                
+            </div>
+            
+            <h2>2 Bedrooms Small Condo for Rent in San Miguel</h2>
+            <p class="location"> <i style="color: blue;" class="fas fa-map-marker-alt"> </i> Location: San Miguel,Bohol </i></p>
+            <p class="rating"> &#9733; Rating: 4.5/5</p>
+            <p class="price">Price: php 12,500/per Month</p>
+     
+            <form id="rentalForm">
+                <label for="days">Number of Month:</label>
+                <input type="number" id="days" name="days" min="1" required>
+        
+                <button type="button" onclick="calculateTotal()">Calculate Total</button>
+            </form>
+        
+            <h3>Total Cost: Php <span id="totalCost">0</span></h3>
+        
+
+            <p style="background-color: rgb(221, 229, 236); padding: 10px; border-radius: 10px; font-size: 15px;"> Brand New Residential Modern 3 Storey Townhouse (Move-in ready) FOR SALE Clean Title Cash or Bank Financing When you purchase this, you will within the close proximity with SM Lanang Premiere and Damosa.
+                <br> Details: 83 square meter Lot area 154 square meter Floor area 2 Bedrooms | 3.5 Toilet/Bath | 1 Car Parking FINISHES & INCLUSIONS: - Lighting fixtures - Kitchen modular cabinet - Bedroom modular cabinets - Cooktop and Rangehood <br> - Shower water heater in all Toilet/Bath - Stainless water tank and water pressure tank Unit A (1-4) 154 sqm Floor Area With Walk-in pantry, bigger laundry, and service area
+
+            </p>
+            <br>
+            <a href="index2.html" id="backButton">Go Back</a>
+        </div>
+      
+       
+    </div>
+    
+
+    <div class="contain">
+        <div class="card">
+          <img src="428362516_424327880127165_3638691429282971288_n.jpg" alt="Avatar" class="avatar">
+          <h1>Agent Information</h1>
+          <p><strong>Name:</strong> John Peter Avenido </p>
+          <p><strong>Email:</strong> peter@gmail.com</p>
+          <p><strong>Phone:</strong> 09123497757</p>
+          <a href="https://scontent.fceb1-2.fna.fbcdn.net/v/t39.30808-6/416424653_3621636734758053_8844880676910063828_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=efb6e6&_nc_eui2=AeHUqYi_hgc8qr6NvOCchV8GmOFtzY74ZYWY4W3NjvhlhRz5DgguUgyS_5vmH3Txly-pdCiaz8k9GNgYhZaXTH7c&_nc_ohc=JiVBQVPifa8AX-5JcGs&_nc_ht=scontent.fceb1-2.fna&oh=00_AfBvG6Oitspok1HSy04e3tPOE5uNv2igbF5Xz_fTiN39Ag&oe=65E4945C" class="contact-link">Contact </a>
+        </div>
+      
+     </div>
+
+     <footer>
+        <div class="footer-content">
+            <div>
+                <h3>Contact Us</h3>
+                <p>Email: contact@propertyrental.com</p>
+                <p>Phone: +123456789</p>
+                <p>Address: 123 Main Street, City, Country</p>
+            </div>
+            <div>
+                <h3>About Us</h3>
+                <p>Welcome to Property Rental! We provide the best rental solutions for all your property needs.</p>
+            </div>
+            <div class="fotlik">
+                <h3>Follow Us</h3>
+                <a href="#" class="fa fa-facebook">Facebook</a>
+                <a href="#" class="fa fa-twitter">Twitter</a>
+                <a href="#" class="fa fa-instagram">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2021 Property Rental. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script src="ScriptSanmig.js"></script>
+
+</body>
+
+</html>
